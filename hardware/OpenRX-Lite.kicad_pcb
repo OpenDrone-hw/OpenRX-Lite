@@ -267,9 +267,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c96fcc3f-9701-463b-8ed6-0215a9de8ce7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49b2e11e-f3e7-44a2-bc85-9745239137bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/9ead1339-b797-4d6d-b3d6-6344915fd2b2")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -435,9 +459,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "caa0a893-24aa-4eeb-a7d5-09f1f5323b23")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "LQP03TN24NH02D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1874b438-e588-44a7-a3ac-b0f927b3e371")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/1b3b324b-4dc7-4ef0-b8de-ebbd2e788da0")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -509,7 +557,7 @@
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+			(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "15fcf1f0-03f0-4f3c-a0da-ce7a255c3bc1")
@@ -567,7 +615,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -580,7 +628,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/eb800128-80f7-4ddf-a030-36864919baca")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -711,7 +759,7 @@
 			)
 		)
 		(property ki_fp_filters "Pin* Test*")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -731,7 +779,7 @@
 			(size 1.2 1)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+			(net "/ESP32-C3 + SX1281 Core/BOOT")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "883a2fbd-3465-4d52-973e-1e7c5c0c8938")
@@ -852,7 +900,7 @@
 			)
 		)
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/ca7b1f9b-58b8-4871-9709-418cd127e3a8")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -1052,9 +1100,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abf9a429-46e0-4f95-a0b1-10ab5c818547")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1H150JA01D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "100d3019-3876-4503-a7e3-d662068f2c61")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/7aa15c2a-4082-4303-b4c4-55e795e82265")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -1220,9 +1292,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6de2bc1d-4029-49d2-a1ce-417077842c5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61A105ME44D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a654882c-4534-4d85-9157-d39e70749f19")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/c68b4f58-2070-4bdc-9f19-1048f8c9afe2")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -1350,7 +1446,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "test point"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1363,7 +1459,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/2adff0ae-c737-4855-a5ef-54dbe5ccbdd1")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -1495,7 +1591,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/f8aa056d-6e0c-4a4f-8f1b-7068ba9d6e79")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -1639,9 +1735,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38fef366-3958-48e2-805f-47f2d4a45719")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "LQP03TN2N0B02D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce849363-eb27-4b3b-af94-42e9dec6f502")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/d6d9e6df-806c-4d9e-ae25-69d8ecd60bed")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -1806,8 +1926,32 @@
 				)
 			)
 		)
+		(property "Manufacturer" "XINGLIGHT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d60da23d-1ef1-4c8d-b2bd-c023e34a1a88")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "XL-1010RGBC-2812B"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e73ed1c2-26c3-41b3-a875-f2d865048a14")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/e004317e-644b-4552-95be-fb8156887882")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -1892,7 +2036,7 @@
 			(at 0.42 0.42)
 			(size 0.45 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+			(net "/ESP32-C3 + SX1281 Core/LED")
 			(pinfunction "DIN_4")
 			(pintype "unspecified")
 			(uuid "37260b1f-3d30-499e-a64d-11cf2e81ef38")
@@ -1988,9 +2132,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b6fb195-caff-43d2-a565-78af58496859")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61A103KA01J"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f41f71b4-0e79-4d49-82c1-b90a65369c46")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/68076e7c-5410-4a4a-92aa-47604ccd7a84")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -2156,9 +2324,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f805f277-3357-445c-b3c9-9597e6ba2bb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1e206a2-19c7-4894-9586-383d3a7beee8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/dda0505a-c0c5-46da-92ab-da1a4e77f5f1")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -2229,7 +2421,7 @@
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+			(net "/ESP32-C3 + SX1281 Core/RST")
 			(pintype "passive")
 			(uuid "0a677832-bb9c-4485-b820-b7ea0b6912d8")
 		)
@@ -2324,9 +2516,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7d6da69-2f7a-46bb-8d50-4892fbec1d5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c9422f8-9f64-4302-a003-ec30433dc289")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/be144202-4512-44a0-8751-ec7203efc7f7")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -2453,7 +2669,7 @@
 		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/c20eea41-fc44-4bc8-9577-7d7d48eed05f")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -2610,9 +2826,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99d2ba6d-14a7-4b04-a763-c47799f70f4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61A105ME44D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b350abef-20a5-46ac-8517-25b4db553472")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/e6a43ccc-9ee5-4946-8c61-3c9d89f8a328")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -2776,8 +3016,32 @@
 				)
 			)
 		)
+		(property "Manufacturer" "SEMTECH"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "838fa14d-5224-48f2-b20b-ce47765b9fb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SX1281IMLTRT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "088eb13f-e6ee-4cc4-ad17-1f06498ab166")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/92a124af-ec8a-4c42-b178-88c22a2f6b57")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -2844,7 +3108,7 @@
 			(at -2 -0.25 90)
 			(size 0.28 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+			(net "/ESP32-C3 + SX1281 Core/RST")
 			(pinfunction "NRESET_3")
 			(pintype "unspecified")
 			(uuid "c736ad96-31f5-4066-863a-63ad0df670c7")
@@ -2880,7 +3144,7 @@
 			(at -1.25 2)
 			(size 0.28 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+			(net "/ESP32-C3 + SX1281 Core/BUSY")
 			(pinfunction "BUSY_7")
 			(pintype "unspecified")
 			(uuid "bff5ede3-0f91-4b4f-9fe0-8c9b115dba07")
@@ -2889,7 +3153,7 @@
 			(at -0.75 2)
 			(size 0.28 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+			(net "/ESP32-C3 + SX1281 Core/DIO1")
 			(pinfunction "DIO1_8")
 			(pintype "unspecified")
 			(uuid "a0441724-de4c-4648-88df-a639789032f9")
@@ -2961,7 +3225,7 @@
 			(at 2 -0.25 90)
 			(size 0.28 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+			(net "/ESP32-C3 + SX1281 Core/MISO")
 			(pinfunction "MISO_TX_16")
 			(pintype "unspecified")
 			(uuid "10be94fc-23c6-4aa0-a927-27b50f6de391")
@@ -2970,7 +3234,7 @@
 			(at 2 -0.75 90)
 			(size 0.28 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/MOSI")
+			(net "/ESP32-C3 + SX1281 Core/MOSI")
 			(pinfunction "MOSI_RX_17")
 			(pintype "unspecified")
 			(uuid "2e5d849a-bb82-48f1-8290-41b4ef39d57f")
@@ -2979,7 +3243,7 @@
 			(at 2 -1.24 90)
 			(size 0.28 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/SCK")
+			(net "/ESP32-C3 + SX1281 Core/SCK")
 			(pinfunction "SCK_RTSN_18")
 			(pintype "unspecified")
 			(uuid "5a39d647-18f5-4199-92ac-f2d0c97a0609")
@@ -2988,7 +3252,7 @@
 			(at 1.25 -2)
 			(size 0.28 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+			(net "/ESP32-C3 + SX1281 Core/NSS")
 			(pinfunction "NSS_CTS_19")
 			(pintype "unspecified")
 			(uuid "d3b7e55f-01af-483b-90ed-7ed6512336ca")
@@ -3139,9 +3403,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96171a30-d143-416b-b4c1-876524b24176")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "333f24c5-dc79-4b3a-b57c-c4cdb1507e65")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/fa768b2a-bd5e-4a1c-aa3d-9f1fa07d11aa")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -3307,9 +3595,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4de5510-62cb-456f-9751-9571b1c24592")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d062d22-e066-44d6-b2e3-d22b97b27e39")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/f9eff039-32bf-4a3e-bc74-a2c74d2e5ec6")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -3472,8 +3784,32 @@
 				)
 			)
 		)
+		(property "Manufacturer" "MOLEX"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0304777c-5dee-4637-ba21-3dce81a882e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "479480001"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62e1a8eb-f67b-4d54-aad4-7c910fe05934")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/4b265099-bb68-4381-b438-859240b7c41d")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -3641,9 +3977,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06400262-3d57-4b66-a4ef-435efb0bf73b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM155R60J106ME44D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "953c2887-e42c-4021-8fb1-e1b9f4697ab6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/38f4a8e7-5621-44b1-8e5c-78c3a3e30bed")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -3793,8 +4153,32 @@
 				)
 			)
 		)
+		(property "Manufacturer" "JSCJ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9972f18d-8962-4d9f-a0c4-ce5d3a43f816")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CJ17-400001010B20"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb44aec4-eb17-4edc-958f-37ed21c59119")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/65d62411-02aa-4166-95f9-62519eb3ce48")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -3870,7 +4254,7 @@
 			(at 0.55 -0.4 180)
 			(size 0.73 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+			(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 			(pinfunction "3_3")
 			(pintype "input")
 			(uuid "4ed2c8c9-e804-4c50-9611-3418a5779d38")
@@ -3975,9 +4359,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ea1300f-c8af-49d5-86fe-b8179ce837a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM0335C1H150JA01D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdd5a11a-fdf5-478c-ac0f-6f2a1d5e96df")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/cd207571-f3a1-413d-b01b-f3109c1afa9b")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -4039,7 +4447,7 @@
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+			(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 			(pintype "passive")
 			(uuid "1f3def8a-bd2c-4372-b38d-076639226d8e")
 		)
@@ -4143,9 +4551,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70f068f8-42ce-4c7b-a6d6-9ce7e7fe76a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61A105ME44D"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "025c6e25-d3cb-4ca1-a7cb-c58030acdeeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/282e8b23-653a-4aa2-afe3-d1f215efe83b")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -4311,9 +4743,33 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "569a9ac2-2472-45a4-ac99-0c362b1bbb3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd95b395-ffbe-4156-a0bd-e7c831d8ec4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/24d164ce-496a-4897-bbd7-3a0515fa5496")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -4471,9 +4927,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "359b1854-685f-4188-b2e6-d83e353e79e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61A105ME44D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ba1ef847-566b-44d9-947e-8421aec75522")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/8978ec5a-02df-4702-9a9f-71d99b2c66bf")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -4656,7 +5138,7 @@
 		)
 		(property ki_fp_filters "QFN*1EP*5x5mm*P0.5mm*EP3.7x3.7mm*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/fe37efc9-18d2-430e-86f3-c02e985babde")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -4966,7 +5448,7 @@
 			(size 0.8 0.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+			(net "/ESP32-C3 + SX1281 Core/DIO1")
 			(pinfunction "XTAL_32K_N_5")
 			(pintype "bidirectional")
 			(uuid "e5e1c99e-ea5e-4dbe-bab8-1c0aeae5fbb1")
@@ -4976,7 +5458,7 @@
 			(size 0.8 0.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+			(net "/ESP32-C3 + SX1281 Core/RST")
 			(pinfunction "GPIO2_6")
 			(pintype "bidirectional")
 			(uuid "2b21adae-53b1-4b61-93d6-3b780dc967bc")
@@ -4986,7 +5468,7 @@
 			(size 0.8 0.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+			(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 			(pinfunction "CHIP_EN_7")
 			(pintype "bidirectional")
 			(uuid "7dcee425-abe0-45ff-9571-031ef4de2df8")
@@ -4996,7 +5478,7 @@
 			(size 0.8 0.25)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+			(net "/ESP32-C3 + SX1281 Core/BUSY")
 			(pinfunction "GPIO3_8")
 			(pintype "bidirectional")
 			(uuid "096d48a6-e224-46e6-8039-cbb4486e9716")
@@ -5006,7 +5488,7 @@
 			(size 0.25 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/MOSI")
+			(net "/ESP32-C3 + SX1281 Core/MOSI")
 			(pinfunction "MTMS_9")
 			(pintype "bidirectional")
 			(uuid "78d05495-d849-4caf-9598-a7da7304a5eb")
@@ -5016,7 +5498,7 @@
 			(size 0.25 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+			(net "/ESP32-C3 + SX1281 Core/MISO")
 			(pinfunction "MTDI_10")
 			(pintype "bidirectional")
 			(uuid "12cbb2aa-ba46-4219-9e44-d324e41171bc")
@@ -5036,7 +5518,7 @@
 			(size 0.25 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/SCK")
+			(net "/ESP32-C3 + SX1281 Core/SCK")
 			(pinfunction "MTCK_12")
 			(pintype "bidirectional")
 			(uuid "7b5899d0-6b1b-490e-aeff-088fdb3b1d85")
@@ -5046,7 +5528,7 @@
 			(size 0.25 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+			(net "/ESP32-C3 + SX1281 Core/NSS")
 			(pinfunction "MTDO_13")
 			(pintype "bidirectional")
 			(uuid "a3f76f76-b0eb-435b-95df-19a5011cf161")
@@ -5056,7 +5538,7 @@
 			(size 0.25 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+			(net "/ESP32-C3 + SX1281 Core/LED")
 			(pinfunction "GPIO8_14")
 			(pintype "bidirectional")
 			(uuid "293e7028-26ca-43e6-abda-977a1efe1b50")
@@ -5066,7 +5548,7 @@
 			(size 0.25 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+			(net "/ESP32-C3 + SX1281 Core/BOOT")
 			(pinfunction "GPIO9_15")
 			(pintype "bidirectional")
 			(uuid "e4f1993d-b7b1-44ee-a7b4-a655c3064ec9")
@@ -5196,7 +5678,7 @@
 			(size 0.25 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+			(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 			(pinfunction "XTAL_N_29")
 			(pintype "bidirectional")
 			(uuid "292dce7c-bd05-4098-bde2-03c2d9101a7d")
@@ -5206,7 +5688,7 @@
 			(size 0.25 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+			(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 			(pinfunction "XTAL_P_30")
 			(pintype "bidirectional")
 			(uuid "51e821b7-02a0-4cdc-80f2-dcf231b1f086")
@@ -5325,9 +5807,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c8a5c354-57d2-44e6-bb98-7e05b33567e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM0335C1H1R2BA01D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "007bd3a8-0214-4076-a67f-39ede1194e33")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/a4abdded-a85d-41a4-9447-78f9714923a8")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -5500,9 +6008,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dc05523e-d0e0-4fa1-8823-737641e4adfb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8026d61c-57f6-4c07-b10c-2fae8eb9225f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/42f50f2d-fe66-4349-b7f4-bfe81cc49b09")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -5673,8 +6207,34 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "TI"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "67ead855-7fbf-4f85-8ff2-4e00fdef26c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "TLV75533PDQNR"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bc0d72bb-1bf5-487d-8793-35fc99aaddbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/498b970b-9b97-4830-a358-7e3e1e084e98")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -5927,9 +6487,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6f200b0e-f723-45a0-a094-d18047fd9b46")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61A105ME44D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bd864474-3795-46d1-8db0-253e4ec61dfa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/aba60d69-4126-4ab6-b6fa-bf7952bcb772")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -5992,7 +6578,7 @@
 			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+			(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 			(pintype "passive")
 			(uuid "5019bc69-4512-48e1-b995-e7ce93f690ab")
 		)
@@ -6088,9 +6674,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "46cb1bb5-0a92-4e44-9162-fd586bcd5bce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "LQP03TN2N5C02D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "421861a8-e46a-4d9a-911a-42d48a492f9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/db50c759-9503-4776-92be-bd88ea0cd35b")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -6153,7 +6765,7 @@
 			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/WIFI")
+			(net "/ESP32-C3 + SX1281 Core/WIFI")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "0c74f53e-1d9c-4c5c-91a5-f22702457812")
@@ -6275,7 +6887,7 @@
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/71d9999b-87db-4f36-a936-78662d61aea9")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -6436,9 +7048,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cce45d2e-4f66-4773-9bd0-edaabdd91c6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e79d1261-d09a-487a-a3b4-8fef6f5e59ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/fe8d88bb-4010-4c48-8bee-fe69b661368d")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -6501,7 +7139,7 @@
 			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+			(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 			(pintype "passive")
 			(uuid "184825c7-322e-437d-87f1-bcea28bfb784")
 		)
@@ -6609,8 +7247,34 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Johanson Dielectrics"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a6eee08c-ec65-4dc2-95b1-428970d45441")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "2450AT18A100E"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f3bca6a3-064e-4cf0-860c-5e5f8e428d1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/96ef32de-64ac-46bb-bff4-e7a64bda7d68")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -6658,7 +7322,7 @@
 			(at -1.58 0)
 			(size 1 1.75)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "/ESP32-C3 + SX1281 Core (UFL)/WIFI")
+			(net "/ESP32-C3 + SX1281 Core/WIFI")
 			(pintype "unspecified")
 			(uuid "1125bc6d-4169-4459-9ae6-0a05b0b54b73")
 		)
@@ -6767,9 +7431,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7a9fca2c-9cef-41b4-88b4-883f94b3aa58")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "43ac84fc-7c68-4aea-93da-7e8e09e9b165")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/a322cd1c-784f-4340-83dc-ab5daf6f1ac3")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -6942,9 +7632,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cc15f4d2-a512-4d8c-aed1-3f7c5be5e858")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61A103KA01J"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fce1f2e9-4758-4a4b-9e6c-fca4eaf88034")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/1bd6f498-ed0c-4eac-852b-66666736060e")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -7117,9 +7833,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4b342ea6-11ff-4197-9bc8-3633434016de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3aa46a07-5ce0-4cb1-b8e6-bfe6555753af")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/b193d712-83ad-427f-9d85-746c6644fe2c")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -7191,7 +7933,7 @@
 			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+			(net "/ESP32-C3 + SX1281 Core/LED")
 			(pintype "passive")
 			(uuid "5cbbe7d9-f9b0-416c-8afb-a1515ed860c7")
 		)
@@ -7292,9 +8034,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1d215308-7cb5-444a-950f-0e8eed31a9e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b3df6236-d340-4a7f-92bb-7a7341c03290")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/f823fa11-b59b-420e-a216-08ed2add6209")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -7366,7 +8134,7 @@
 			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+			(net "/ESP32-C3 + SX1281 Core/BOOT")
 			(pintype "passive")
 			(uuid "cc957e12-3384-4b0d-8671-88231be74252")
 		)
@@ -7467,9 +8235,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "eb5f5714-0a58-41b6-bdc3-7245f50b184b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61A105ME44D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9416b9d3-f580-4c9a-9e44-056574cbbb81")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/12873075-aaa9-46a7-ba3f-e1f9c79e9ff3")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -7642,9 +8436,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d599eeaa-5810-4dbc-9977-cd38cc2453b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61A103KA01J"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5df01503-ca0c-4148-a95c-1d940ae61b8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/5c82c2d3-aeb1-4fc6-8e9e-c6f97818da3c")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -7763,7 +8583,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${KIPRJMOD}/KiCad-Library/datasheet/TXC-OW-Series.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -7813,8 +8633,34 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "YXC Crystal Oscillators"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1ec8ed59-b688-411a-bb1d-5ac0d07d1580")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "OW7EL89CENUNFAYLC-52M"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8a2660b5-7d3d-4ef2-b442-21b553e20670")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/cfc6c5e3-ef52-4d02-bf1e-1475d8f5772b")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -7988,9 +8834,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bbecfaf9-174a-4187-bf84-276a055b7c29")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM0335C1H1R2BA01D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ec75b572-55af-417a-8f9a-9d7f6a5493ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/d866df18-ff65-402e-800d-b44d43738964")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -8053,7 +8925,7 @@
 			(size 0.46 0.4)
 			(layers "B.Cu" "B.Mask")
 			(roundrect_rratio 0.25)
-			(net "/ESP32-C3 + SX1281 Core (UFL)/WIFI")
+			(net "/ESP32-C3 + SX1281 Core/WIFI")
 			(pintype "passive")
 			(uuid "e0636fe2-3392-4bc9-9c75-36a261889b01")
 		)
@@ -8163,9 +9035,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "42e501e7-32ed-4390-8873-42ec1d803116")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "167fbb41-435d-4e63-a886-b78cb745ca28")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/395a7d68-d201-483c-a575-d54d77abfc94")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -8338,9 +9236,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "08847e22-9ef8-40b0-854f-4df3d464988f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "33569b5f-fb24-4654-bd82-3fae9621ba43")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/e709d9e5-cb1b-4c56-a3a0-d11a1cdfde3a")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -8513,9 +9437,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "FH"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7acb2309-2139-45ac-9f70-65aa6a249db8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "0201B102K500NT"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "af8585f7-e1a5-4439-8bf0-32eaae70c903")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/7aeaf8bc-f30d-4e5d-bb72-ecde28292ab1")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -8688,9 +9638,35 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "muRata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "066a63bf-71cf-4c65-829b-33029d3d800e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "GRM033R60J474KE90D"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f1bff409-72ca-40a9-a153-839e6194792a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/d4225140-81df-42e7-abd7-e679e5ab5187/790fed94-68a6-4b49-83a2-aa7cb0d61f47")
-		(sheetname "/ESP32-C3 + SX1281 Core (UFL)/")
+		(sheetname "/ESP32-C3 + SX1281 Core/")
 		(sheetfile "esp32c3_sx1281_lite.kicad_sch")
 		(units
 			(unit
@@ -10367,7 +11343,7 @@
 		(end 109.6 104.93)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 		(uuid "f94951fd-d9f0-4539-a074-8645b9e11c35")
 	)
 	(via
@@ -10375,7 +11351,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 		(uuid "46695973-acae-4859-9e13-29f0515a9d8b")
 	)
 	(segment
@@ -10383,7 +11359,7 @@
 		(end 108.865 103.435001)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 		(uuid "1a91235a-7f80-46d1-a87b-fe750412e67a")
 	)
 	(segment
@@ -10391,7 +11367,7 @@
 		(end 108.865 104.44604)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 		(uuid "1eda1359-a442-4a19-898f-3da93a445069")
 	)
 	(segment
@@ -10399,7 +11375,7 @@
 		(end 109.34896 104.93)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 		(uuid "220cda45-936b-42be-b92b-d4d8e548fda3")
 	)
 	(segment
@@ -10407,7 +11383,7 @@
 		(end 109.4 103.3)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 		(uuid "8ab40573-f019-4cde-b565-7fb40a0bfe2b")
 	)
 	(segment
@@ -10415,7 +11391,7 @@
 		(end 109.000001 103.3)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_P")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_P")
 		(uuid "b73bb0c3-6186-41bd-8f42-b097950af2a7")
 	)
 	(segment
@@ -10543,7 +11519,7 @@
 		(end 109.16 108.05)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "0bd68aa5-0c04-4c2c-89db-bf971c8ef3e2")
 	)
 	(segment
@@ -10551,7 +11527,7 @@
 		(end 108.86 108.35)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "3600b1b5-38d4-4e75-9868-b6669568ac7b")
 	)
 	(segment
@@ -10559,7 +11535,7 @@
 		(end 102.05 108.35)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "915b3193-b4fe-4855-aaac-3c8679be5bc7")
 	)
 	(via
@@ -10567,7 +11543,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "386bab5f-e11b-4226-8131-33e5742fd657")
 	)
 	(via
@@ -10575,7 +11551,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "60e3caa5-73cf-4dd9-898f-9ce9646d9651")
 	)
 	(segment
@@ -10583,7 +11559,7 @@
 		(end 103.69 101.1)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "2aa93b8e-7c14-41b1-b3df-182fd8149e42")
 	)
 	(segment
@@ -10591,7 +11567,7 @@
 		(end 103.18 101.1)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "307cf1ed-f9c5-4a5e-9c77-042b0d56897d")
 	)
 	(segment
@@ -10599,7 +11575,7 @@
 		(end 102.8 100.72)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "73b5ee91-61a6-4e70-93f5-b109652bb1ba")
 	)
 	(segment
@@ -10607,7 +11583,7 @@
 		(end 103.89 101.3)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "cf337225-420c-4a78-b187-5b123447e60e")
 	)
 	(segment
@@ -10615,7 +11591,7 @@
 		(end 100.245 105.167096)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "192ae084-dc03-4697-9e9a-09812178ad47")
 	)
 	(segment
@@ -10623,7 +11599,7 @@
 		(end 102.555 102.295)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "34b5ac2b-b516-4229-b99d-d8aa0ce53eae")
 	)
 	(segment
@@ -10631,7 +11607,7 @@
 		(end 101.6 107.9)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "401f5a40-0050-455d-bf37-f7e28e80c5ce")
 	)
 	(segment
@@ -10639,7 +11615,7 @@
 		(end 100.245 106.545)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "756aa0ed-4b43-420c-8255-42dd48928218")
 	)
 	(segment
@@ -10647,7 +11623,7 @@
 		(end 102.555 102.857096)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "b5108531-6046-49b8-81b1-d2ef8f618cac")
 	)
 	(segment
@@ -10655,7 +11631,7 @@
 		(end 103.61 101.24)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BOOT")
+		(net "/ESP32-C3 + SX1281 Core/BOOT")
 		(uuid "fba4a2a2-bb8b-4ece-b03b-6fad3414a67a")
 	)
 	(segment
@@ -10856,7 +11832,7 @@
 		(end 103.47 100.87)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "2d6382d8-e3c2-4e5d-a5af-f676919168a5")
 	)
 	(segment
@@ -10864,7 +11840,7 @@
 		(end 103.962178 100.41)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "c3ee6e9e-b3ec-4222-928f-0f75fadd2f8f")
 	)
 	(segment
@@ -10872,7 +11848,7 @@
 		(end 103.93 100.41)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "dca793e2-8102-48c7-b8b3-227221a1b833")
 	)
 	(via
@@ -10880,7 +11856,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "34c2135a-aa51-471e-993f-2e65172b6ca4")
 	)
 	(segment
@@ -10888,7 +11864,7 @@
 		(end 104.899999 101.8)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "1401ed77-ae6c-4ac7-9d6f-be33fd4cc134")
 	)
 	(segment
@@ -10896,7 +11872,7 @@
 		(end 105.035 100.65396)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "1b818caf-bf7b-4ade-b470-daf72b2a6db3")
 	)
 	(segment
@@ -10904,7 +11880,7 @@
 		(end 103.982178 100.4)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "29df66bb-46d3-403b-b61e-ed3d5aa97dcd")
 	)
 	(segment
@@ -10912,7 +11888,7 @@
 		(end 103.47 101.45)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "3dec93ba-1247-4ef6-af14-db6304599d8f")
 	)
 	(segment
@@ -10920,7 +11896,7 @@
 		(end 105.035 101.664999)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "4bcb8350-9f2f-463f-9e98-b920a285f23e")
 	)
 	(segment
@@ -10928,7 +11904,7 @@
 		(end 104.5 101.8)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "5297fe15-ad05-4fc5-a951-5d464154671e")
 	)
 	(segment
@@ -10936,7 +11912,7 @@
 		(end 104.78104 100.4)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "7bfc4799-2073-4584-9dbe-5848ff7c7563")
 	)
 	(segment
@@ -10944,7 +11920,7 @@
 		(end 103.82 101.8)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/LED")
+		(net "/ESP32-C3 + SX1281 Core/LED")
 		(uuid "c7887768-7846-46fc-98f8-0c772bbb72a9")
 	)
 	(segment
@@ -10952,7 +11928,7 @@
 		(end 101.121212 104.8)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "5ee094a5-4918-4d62-8ce1-d004f3fd95b6")
 	)
 	(segment
@@ -10960,7 +11936,7 @@
 		(end 101.135 104.813788)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "6f507d8d-1e23-476d-b523-7f049ed1ddd6")
 	)
 	(segment
@@ -10968,7 +11944,7 @@
 		(end 100.98 103.531091)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "972a98fc-4218-4f0b-b7c2-5012334503ff")
 	)
 	(segment
@@ -10976,7 +11952,7 @@
 		(end 100.6 104.8)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "aca79591-74d9-4598-9036-c7a1ffabd453")
 	)
 	(segment
@@ -10984,7 +11960,7 @@
 		(end 101.135 103.686091)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "d422146b-49e6-441c-842a-224dc7f41f23")
 	)
 	(segment
@@ -10992,7 +11968,7 @@
 		(end 100.98 101.9)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "ea7461bb-8492-43ff-bea3-3598bff17aa7")
 	)
 	(via
@@ -11000,7 +11976,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "5f20454d-ec91-4f1e-b323-3945ff15222d")
 	)
 	(via
@@ -11008,7 +11984,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "7384c0a5-dd79-4506-ae94-c50453959ae8")
 	)
 	(segment
@@ -11016,7 +11992,7 @@
 		(end 106.2 105.399999)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "1062683a-9c31-4285-8052-2f9d5cca875b")
 	)
 	(segment
@@ -11024,7 +12000,7 @@
 		(end 105.335 105.97989)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "2451fb1c-4cd8-4814-a099-0da55be62855")
 	)
 	(segment
@@ -11032,7 +12008,7 @@
 		(end 104.96 106.89)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "2a1c7c05-c2d2-440f-8d7c-0799a0b78818")
 	)
 	(segment
@@ -11040,7 +12016,7 @@
 		(end 105.71489 105.6)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "5fd8a6b1-b2e7-432c-a8b4-5f7323336b90")
 	)
 	(segment
@@ -11048,7 +12024,7 @@
 		(end 105.999999 105.6)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "64528e86-b0b2-4cdf-94a5-e0302eb9f812")
 	)
 	(segment
@@ -11056,7 +12032,7 @@
 		(end 105.335 106.515)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "8ab70d07-8a81-42ae-a6a3-1ccc683ab5e1")
 	)
 	(segment
@@ -11064,7 +12040,7 @@
 		(end 106.2 105)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "da80cd08-c5cc-43b0-a58d-109d3c362558")
 	)
 	(segment
@@ -11072,7 +12048,7 @@
 		(end 104.51 106.89)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "e19c39e6-aa58-4ddf-a283-5510db53bead")
 	)
 	(segment
@@ -11080,7 +12056,7 @@
 		(end 104.5 106.9)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "b5c6e9d0-ab57-4322-99db-c528500e3a3b")
 	)
 	(segment
@@ -11088,7 +12064,7 @@
 		(end 102.5 104.9)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/RST")
+		(net "/ESP32-C3 + SX1281 Core/RST")
 		(uuid "b7a88533-71fe-48ed-b560-c3a601a890c2")
 	)
 	(via
@@ -11384,7 +12360,7 @@
 		(end 101.35 106.321162)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+		(net "/ESP32-C3 + SX1281 Core/BUSY")
 		(uuid "374182fa-2b4e-4439-bbd4-3c605320c699")
 	)
 	(segment
@@ -11392,7 +12368,7 @@
 		(end 101.35 106.85)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+		(net "/ESP32-C3 + SX1281 Core/BUSY")
 		(uuid "acbd0815-d867-4bba-974a-c31794bf25dd")
 	)
 	(via
@@ -11400,7 +12376,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+		(net "/ESP32-C3 + SX1281 Core/BUSY")
 		(uuid "d2b37b63-db6d-497e-8500-c0b722c02c13")
 	)
 	(segment
@@ -11408,7 +12384,7 @@
 		(end 101.31 106.281162)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+		(net "/ESP32-C3 + SX1281 Core/BUSY")
 		(uuid "3b46450c-6174-4755-9373-b612f5b0a7e4")
 	)
 	(segment
@@ -11416,7 +12392,7 @@
 		(end 105.2 105)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+		(net "/ESP32-C3 + SX1281 Core/BUSY")
 		(uuid "3cada361-e1dc-4d2e-8e6e-005300f66d29")
 	)
 	(segment
@@ -11424,7 +12400,7 @@
 		(end 101.99 104.9)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+		(net "/ESP32-C3 + SX1281 Core/BUSY")
 		(uuid "7d76ff25-670d-4909-a5f4-6d143bfaf9a5")
 	)
 	(segment
@@ -11432,7 +12408,7 @@
 		(end 105.1 104.9)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+		(net "/ESP32-C3 + SX1281 Core/BUSY")
 		(uuid "c7845a45-89e6-402c-a436-5af49132329f")
 	)
 	(segment
@@ -11440,7 +12416,7 @@
 		(end 101.31 105.58)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/BUSY")
+		(net "/ESP32-C3 + SX1281 Core/BUSY")
 		(uuid "ffbba576-4f96-4cf8-bad7-a8749e833940")
 	)
 	(segment
@@ -11448,7 +12424,7 @@
 		(end 104.905 107.585)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "12b329cd-0736-4434-9f30-9eba8535a520")
 	)
 	(segment
@@ -11456,7 +12432,7 @@
 		(end 101.85 107.249454)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "4c1281a9-0f1a-4dd8-a737-ac31d4fd0ee9")
 	)
 	(segment
@@ -11464,7 +12440,7 @@
 		(end 101.85 106.85)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "585a4a6b-9fed-4a2f-81ac-2ebbf30b45eb")
 	)
 	(segment
@@ -11472,7 +12448,7 @@
 		(end 102.185546 107.585)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "87d242db-9c3d-4373-a1da-0972f75d2630")
 	)
 	(segment
@@ -11480,7 +12456,7 @@
 		(end 105.11 107.38)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "bc497bdb-1ad2-45f4-b3d3-195c80549a51")
 	)
 	(via
@@ -11488,7 +12464,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "0828069d-33fc-4c14-a95c-b242e4fcde97")
 	)
 	(via
@@ -11496,7 +12472,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "21bc6548-eea7-48e8-88f7-912d89ce3880")
 	)
 	(segment
@@ -11504,7 +12480,7 @@
 		(end 106.7 104.39556)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "53e31f2b-d460-43af-a93e-a86c433ee949")
 	)
 	(segment
@@ -11512,7 +12488,7 @@
 		(end 106.71056 104.385)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "9638af19-6518-4a61-8cbb-31b63a919d54")
 	)
 	(segment
@@ -11520,7 +12496,7 @@
 		(end 106.7 105)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "a33dee23-d889-45ef-98eb-c447dbcbf723")
 	)
 	(segment
@@ -11528,7 +12504,7 @@
 		(end 105.28 107.21)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "3f3acf74-aee9-48c0-a95a-612be0a10a78")
 	)
 	(segment
@@ -11536,7 +12512,7 @@
 		(end 105.28 105.82)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "646380d9-6300-435e-a4d7-1fbfc3fa6534")
 	)
 	(segment
@@ -11544,7 +12520,7 @@
 		(end 105.11 107.38)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "e2fcac0f-ea99-48c4-b8c4-0e3f77cb5ff4")
 	)
 	(segment
@@ -11552,7 +12528,7 @@
 		(end 106.715 104.385)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/DIO1")
+		(net "/ESP32-C3 + SX1281 Core/DIO1")
 		(uuid "fd946628-bc69-4080-9ae0-29a8a2cdc518")
 	)
 	(via
@@ -11584,7 +12560,7 @@
 		(end 103.9 104.248909)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+		(net "/ESP32-C3 + SX1281 Core/MISO")
 		(uuid "42d90703-0dc1-46d5-8704-b47aa0f465d8")
 	)
 	(segment
@@ -11592,7 +12568,7 @@
 		(end 104.6 104.8)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+		(net "/ESP32-C3 + SX1281 Core/MISO")
 		(uuid "a860bfad-c6a1-4107-a290-25ab06ea8bc2")
 	)
 	(segment
@@ -11600,7 +12576,7 @@
 		(end 103.9 103.848838)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+		(net "/ESP32-C3 + SX1281 Core/MISO")
 		(uuid "f13f2ff6-0f81-44e0-b0e8-bb18d59a18ab")
 	)
 	(segment
@@ -11608,7 +12584,7 @@
 		(end 104.451091 104.8)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+		(net "/ESP32-C3 + SX1281 Core/MISO")
 		(uuid "f37056c1-a19d-4cfa-a107-1bee7ed976e7")
 	)
 	(via
@@ -11616,7 +12592,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+		(net "/ESP32-C3 + SX1281 Core/MISO")
 		(uuid "c9fa4c65-76eb-4a0a-bf1c-87e5a6974195")
 	)
 	(segment
@@ -11624,7 +12600,7 @@
 		(end 104.465503 103.834497)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+		(net "/ESP32-C3 + SX1281 Core/MISO")
 		(uuid "3bc9b44b-14f4-438d-ac2b-eacc80d3c471")
 	)
 	(segment
@@ -11632,7 +12608,7 @@
 		(end 104.5 103.8)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MISO")
+		(net "/ESP32-C3 + SX1281 Core/MISO")
 		(uuid "e16d50c1-ecb3-4ff6-91b1-d2f55d693051")
 	)
 	(via
@@ -11640,7 +12616,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MOSI")
+		(net "/ESP32-C3 + SX1281 Core/MOSI")
 		(uuid "714d251c-e644-4027-a6f8-161ed11e3342")
 	)
 	(segment
@@ -11648,7 +12624,7 @@
 		(end 104.6 104.3)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/MOSI")
+		(net "/ESP32-C3 + SX1281 Core/MOSI")
 		(uuid "a0d26f81-51de-4e32-84e4-9d4d22ade19a")
 	)
 	(segment
@@ -11656,7 +12632,7 @@
 		(end 104.6 102.9)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/SCK")
+		(net "/ESP32-C3 + SX1281 Core/SCK")
 		(uuid "1dc30f54-08ce-495e-9009-f217d28a6cce")
 	)
 	(segment
@@ -11664,7 +12640,7 @@
 		(end 104.6 103.81)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/SCK")
+		(net "/ESP32-C3 + SX1281 Core/SCK")
 		(uuid "35f971ba-8611-479a-aadf-d15174c6a527")
 	)
 	(segment
@@ -11672,7 +12648,7 @@
 		(end 104.59 102.89)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/SCK")
+		(net "/ESP32-C3 + SX1281 Core/SCK")
 		(uuid "8a907312-09cc-4ede-bd37-51b0d48a3e7a")
 	)
 	(segment
@@ -11680,7 +12656,7 @@
 		(end 104.59 102.81)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/SCK")
+		(net "/ESP32-C3 + SX1281 Core/SCK")
 		(uuid "db561009-a37b-4264-9417-95e2d07d3cf9")
 	)
 	(via
@@ -11688,7 +12664,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/SCK")
+		(net "/ESP32-C3 + SX1281 Core/SCK")
 		(uuid "8bbc0533-f5d6-404c-9515-74cf2f56932e")
 	)
 	(segment
@@ -11696,7 +12672,7 @@
 		(end 103.85 102.85)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+		(net "/ESP32-C3 + SX1281 Core/NSS")
 		(uuid "182735de-78fa-4f0a-975f-5fceaf03ca72")
 	)
 	(segment
@@ -11704,7 +12680,7 @@
 		(end 103.831806 102.868194)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+		(net "/ESP32-C3 + SX1281 Core/NSS")
 		(uuid "a7228ad3-c728-448e-ad84-ed5786cb505e")
 	)
 	(via
@@ -11712,7 +12688,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+		(net "/ESP32-C3 + SX1281 Core/NSS")
 		(uuid "adf05f1e-2402-4c63-bfd6-36211666ca3f")
 	)
 	(segment
@@ -11720,7 +12696,7 @@
 		(end 104.5 102.3)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+		(net "/ESP32-C3 + SX1281 Core/NSS")
 		(uuid "065f482f-b5ef-4cfd-bccf-aeed3e084e95")
 	)
 	(segment
@@ -11728,7 +12704,7 @@
 		(end 104.55 102.3)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+		(net "/ESP32-C3 + SX1281 Core/NSS")
 		(uuid "616d5abd-a15e-43e9-827b-0db3d4c37cc7")
 	)
 	(segment
@@ -11736,7 +12712,7 @@
 		(end 104.06 102.3)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+		(net "/ESP32-C3 + SX1281 Core/NSS")
 		(uuid "7988a883-ecbe-4d4a-9668-ce58ee75b64e")
 	)
 	(segment
@@ -11744,7 +12720,7 @@
 		(end 103.831806 102.528194)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/NSS")
+		(net "/ESP32-C3 + SX1281 Core/NSS")
 		(uuid "8c68350f-6d35-4c2a-9a2a-62f041dae772")
 	)
 	(segment
@@ -11752,7 +12728,7 @@
 		(end 107.53 106.6)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "3a9599a4-f715-49f7-bb7a-5370c69faaa5")
 	)
 	(segment
@@ -11760,7 +12736,7 @@
 		(end 106.8 105.87)
 		(width 0.09)
 		(layer "F.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "c8dd49c0-51c6-4671-99a2-b6cc448c1f43")
 	)
 	(via
@@ -11768,7 +12744,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "123d2338-3120-44a3-9396-f5e1719fd530")
 	)
 	(via
@@ -11776,7 +12752,7 @@
 		(size 0.45)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "8e5a6170-0515-4344-9f10-18a8036a3156")
 	)
 	(segment
@@ -11784,7 +12760,7 @@
 		(end 109.4 102.8)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "1decb9e9-c0c5-4977-91b4-10774b0c9c83")
 	)
 	(segment
@@ -11792,7 +12768,7 @@
 		(end 109.394164 102.808062)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "e9587342-abfd-41e2-bd6b-2eda5ddb44f2")
 	)
 	(segment
@@ -11800,7 +12776,7 @@
 		(end 109.394164 102.805836)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "f2f1b50f-110e-41fb-b16a-47763cfdaf91")
 	)
 	(segment
@@ -11808,7 +12784,7 @@
 		(end 108.1 104.25)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "0d22542e-0082-45bc-bb97-8bbcbd2d480a")
 	)
 	(segment
@@ -11816,7 +12792,7 @@
 		(end 108.1 106.15)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "10abcbe8-7f46-4a91-940d-6c6c7f792d1f")
 	)
 	(segment
@@ -11824,7 +12800,7 @@
 		(end 109.394164 102.955836)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "3b0ad2bb-be65-41ca-b125-2b123e384dd8")
 	)
 	(segment
@@ -11832,7 +12808,7 @@
 		(end 107.65 106.6)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "dc1cb3ac-1bbd-49ed-91cc-7a050195ac0b")
 	)
 	(segment
@@ -11840,7 +12816,7 @@
 		(end 109.394164 102.868044)
 		(width 0.09)
 		(layer "In3.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/XTAL_N")
+		(net "/ESP32-C3 + SX1281 Core/XTAL_N")
 		(uuid "de1d7224-b4d4-44bd-a38e-9357e078924b")
 	)
 	(segment
@@ -11872,7 +12848,7 @@
 		(end 103.3 103.78)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "05c712a8-f7d9-4688-a6cd-a6957c00c4ac")
 	)
 	(segment
@@ -11880,7 +12856,7 @@
 		(end 103.3 103.02)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "08bb9346-71c0-4d3c-83a1-fdd2eafdaf6c")
 	)
 	(segment
@@ -11888,7 +12864,7 @@
 		(end 104.79104 104.69)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "0ff3e611-3584-4da4-a60e-cae0f9ee4b03")
 	)
 	(segment
@@ -11896,7 +12872,7 @@
 		(end 105.564999 104.465)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "2d25a8ba-7474-4d71-beef-852639c8e385")
 	)
 	(segment
@@ -11904,7 +12880,7 @@
 		(end 103.635 104.322904)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "3f5a3cd8-d8a9-4120-a41b-ba45e662cd66")
 	)
 	(segment
@@ -11912,7 +12888,7 @@
 		(end 104.002096 104.69)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "ac47ffa6-8f4d-44cf-96be-0f912a41e6f9")
 	)
 	(segment
@@ -11920,7 +12896,7 @@
 		(end 105.7 104.600001)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "ad4442ad-de4f-4f50-9376-3814c3115109")
 	)
 	(segment
@@ -11928,7 +12904,7 @@
 		(end 103.635 104.115)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "d6ba080c-801a-4144-9b61-c086d2694bd9")
 	)
 	(segment
@@ -11936,7 +12912,7 @@
 		(end 105.01604 104.465)
 		(width 0.09)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/CHIP_EN")
+		(net "/ESP32-C3 + SX1281 Core/CHIP_EN")
 		(uuid "f3a69f25-fedb-4748-b50d-ed9096490efb")
 	)
 	(segment
@@ -11944,7 +12920,7 @@
 		(end 106.52 106)
 		(width 0.127)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/WIFI")
+		(net "/ESP32-C3 + SX1281 Core/WIFI")
 		(uuid "530e64de-92b7-4602-8227-e1ec3af28fc1")
 	)
 	(segment
@@ -11952,7 +12928,7 @@
 		(end 106.06 106.46)
 		(width 0.127)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/WIFI")
+		(net "/ESP32-C3 + SX1281 Core/WIFI")
 		(uuid "6be170e9-0773-47bb-8597-86b722289027")
 	)
 	(segment
@@ -11960,7 +12936,7 @@
 		(end 106.12 107.35)
 		(width 0.127)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/WIFI")
+		(net "/ESP32-C3 + SX1281 Core/WIFI")
 		(uuid "93e25109-0cfc-476b-a0f6-333d9f4c9c77")
 	)
 	(segment
@@ -11968,7 +12944,7 @@
 		(end 106.06 107.29)
 		(width 0.127)
 		(layer "B.Cu")
-		(net "/ESP32-C3 + SX1281 Core (UFL)/WIFI")
+		(net "/ESP32-C3 + SX1281 Core/WIFI")
 		(uuid "a1f29e86-16a2-4b16-b775-8fb697351ea9")
 	)
 	(segment

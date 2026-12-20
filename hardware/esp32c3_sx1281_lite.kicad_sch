@@ -4298,9 +4298,9 @@
 		)
 		(uuid "5b6e1ba3-eb2c-4f4a-bd56-c5cf29e6c347")
 	)
-	(text "1"
+	(text "${REV}"
 		(exclude_from_sim no)
-		(at 392.8302 280.2836 0)
+		(at 392.0301 280.2836 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -4308,6 +4308,7 @@
 				(bold yes)
 				(color 0 0 0 1)
 			)
+			(justify left)
 		)
 		(uuid "9b3e522e-6683-4c24-a332-635f29c40c0c")
 	)
@@ -4357,7 +4358,7 @@
 		)
 		(uuid "dfba983a-c613-42df-a58d-d9822c96d1a1")
 	)
-	(text "07/06/2026"
+	(text "${REV_DATE}"
 		(exclude_from_sim no)
 		(at 338.4742 280.2836 0)
 		(effects
@@ -4410,7 +4411,7 @@
 		)
 		(uuid "bc303a1d-66ee-4585-af03-81056c2d7084")
 	)
-	(text_box "50 Ohm matching pi filter as per ESP schematic checklist.\nExact components TBD\nUse RF grade components here"
+	(text_box "50 Ohm matching pi filter as per ESP schematic checklist.\nFitted: L2 2.5 nH, C21 and C22 1.2 pF\nUse RF grade components here"
 		(exclude_from_sim no)
 		(at 297.18 179.07 0)
 		(size 22.86 16.2161)

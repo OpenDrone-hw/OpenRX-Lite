@@ -594,7 +594,7 @@
 		)
 		(uuid "ef2effa5-24d9-42b6-83be-4e9d37ef5189")
 	)
-	(text "07/06/2026"
+	(text "${REV_DATE}"
 		(exclude_from_sim no)
 		(at 338.8552 280.2836 0)
 		(effects
@@ -607,9 +607,9 @@
 		)
 		(uuid "4c9bf2da-c2a4-49a3-bb44-cfd7edbbe339")
 	)
-	(text "1"
+	(text "${REV}"
 		(exclude_from_sim no)
-		(at 393.2112 280.2836 0)
+		(at 392.4111 280.2836 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -617,6 +617,7 @@
 				(bold yes)
 				(color 0 0 0 1)
 			)
+			(justify left)
 		)
 		(uuid "81e0b990-3eff-4837-96c6-f3cdfd976bb6")
 	)
@@ -648,7 +649,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "d4225140-81df-42e7-abd7-e679e5ab5187")
-		(property "Sheetname" "ESP32-C3 + SX1281 Core (UFL)"
+		(property "Sheetname" "ESP32-C3 + SX1281 Core"
 			(at 25.4 24.6888 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -683,5 +684,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
