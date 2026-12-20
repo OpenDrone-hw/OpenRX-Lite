@@ -53,9 +53,11 @@ The RGB status LED is GPIO8 in GRB order.
 
 ## Layout rules
 
-Keep copper and components out of both antenna keepouts. Preserve the short
-50-ohm SX1281-to-filter-to-antenna path, its ground-via fence, and the isolation
-between the ELRS and Wi-Fi antennas.
+Neither antenna has a copper keepout: filled GND copper runs under the ELRS
+antenna AE2 on F.Cu, In1, In3, In4 and B.Cu, and the 3.3 V plane under the
+Wi-Fi antenna AE1 on In2. Preserve the short 50-ohm SX1281-to-filter-to-antenna
+path, its ground-via fence, and the isolation between the ELRS and Wi-Fi
+antennas.
 
 ## Firmware
 
@@ -98,6 +100,8 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 
 | Rev | Date | Change |
 |---|---|---|
+| rev2.3 | 2026-11-12 | Removed ground connections on U1 GPIO10 and OSC1 DNC. PCB title block and archive name `rev2.3`. |
+| rev2.2 | 2026-09-09 | Added LCSC fields for placed parts. Removed three orphan test pads. The PCB title block reads `rev2`. |
 | rev2 | 2026-08-14 | Fab set re-exported. |
 | rev1 | 2026-03-23 | First released OpenRX Lite design. |
 
