@@ -61,12 +61,8 @@ antennas.
 
 ## Firmware
 
-ExpressLRS target `opendrone.rx_2400.lite` (firmware `Unified_ESP32C3_2400_RX`,
-platform `esp32-c3`, minimum version 4.1.0): the `Generic C3 2400` layout.
-Upload methods are UART, Wi-Fi and Betaflight passthrough. The definition lives
-in [OpenDrone-hw/OpenRX
-`firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware), the
-one source for all OpenRX boards; this repository keeps no copy.
+ExpressLRS target `opendrone.rx_2400.lite`, defined in
+[OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware).
 
 ## Repo
 
@@ -75,11 +71,10 @@ one source for all OpenRX boards; this repository keeps no copy.
 | Maintainer | @bastian2001 |
 | KiCad project | `hardware/OpenRX-Lite.kicad_pro` |
 | Root schematic | `hardware/OpenRX-Lite.kicad_sch`; radio/core sheet `hardware/esp32c3_sx1281_lite.kicad_sch` |
-| Board | `hardware/OpenRX-Lite.kicad_pcb`, 6 layers, 1.0 mm |
-| Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared` retained by the design; `shared/libs/OpenRX-Shared.3dshapes` is a compatibility link for embedded legacy model paths |
+| Board | `hardware/OpenRX-Lite.kicad_pcb` |
+| Local library | `hardware/lib.pretty/` and `hardware/lib.3dshapes/`, nickname `OpenRX-Shared`; `shared/libs/` keeps old model paths working |
 | Shared library | `hardware/KiCad-Library/`, submodule of [OpenDrone-hw/KiCad-Library](https://github.com/OpenDrone-hw/KiCad-Library), nickname `OpenDrone`; exact component datasheets resolve through the project text variable `OPENDRONE_LIB` |
 | Design rules | `hardware/OpenRX-Lite.kicad_dru` |
-| Board setup | 0.09 mm clearance and track, via 0.35 on 0.20 drill |
 | Firmware target | [OpenDrone-hw/OpenRX `firmware/`](https://github.com/OpenDrone-hw/OpenRX/tree/main/firmware) |
 
 ## Environment
@@ -89,8 +84,6 @@ kicad-cli sch erc hardware/OpenRX-Lite.kicad_sch
 kicad-cli pcb drc --schematic-parity --refill-zones hardware/OpenRX-Lite.kicad_pcb
 kicad-cli sch export netlist --format kicadsexpr -o /tmp/OpenRX-Lite.net hardware/OpenRX-Lite.kicad_sch
 ```
-
-This board has no board-specific scripts; any it gets go in a `tools` folder under `hardware`.
 
 ## Rules
 
@@ -104,7 +97,3 @@ The [OpenDrone board rules](https://github.com/OpenDrone-hw/.github/blob/main/CO
 | rev2.2 | 2026-09-09 | Added LCSC fields for placed parts. Removed three orphan test pads. The PCB title block reads `rev2`. |
 | rev2 | 2026-08-14 | Fab set re-exported. |
 | rev1 | 2026-03-23 | First released OpenRX Lite design. |
-
-## By task
-
-- Render the board for the README: `$KPY <hardware-tooling>/hardware/kicad/render_board.py hardware/OpenRX-Lite.kicad_pcb --outdir images`, KiCad closed.
